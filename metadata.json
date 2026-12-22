@@ -1,0 +1,11 @@
+{
+  "name": "Sindhi Virtual Friend (ورچوئل دوست)",
+  "description": "A high-fidelity virtual reflection that speaks Sindhi, analyzes your micro-expressions, and offers Sufi-inspired wisdom in a professional video call interface.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

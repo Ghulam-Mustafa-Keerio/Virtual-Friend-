@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: sindhi-virtual-friend-ws
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: gemini-live
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_LIVE_MODEL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: WS_MAX_CONNECTIONS
+        value: "20"
+      - key: WS_MAX_PAYLOAD_BYTES
+        value: "1048576"
